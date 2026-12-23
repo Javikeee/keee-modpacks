@@ -2185,17 +2185,6 @@
                     }
                 },
                 {
-                    "id": "shaderpacks/ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2/shaders/__pycache__/settingsRanges.cpython-311.pyc",
-                    "name": "shaderpacks/ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2/shaders/__pycache__/settingsRanges.cpython-311.pyc",
-                    "type": "File",
-                    "artifact": {
-                        "size": 2297,
-                        "MD5": "cffb587170c7099077d0e472c6832205",
-                        "url": "https://javikeee.github.io/keee-modpacks/files/cobblemon-hazte-con-todos/overrides/shaderpacks/ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2/shaders/__pycache__/settingsRanges.cpython-311.pyc",
-                        "path": "shaderpacks/ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2/shaders/__pycache__/settingsRanges.cpython-311.pyc"
-                    }
-                },
-                {
                     "id": "shaderpacks/ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2/shaders/world_space/clrwl_gbuffers.fsh",
                     "name": "shaderpacks/ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2/shaders/world_space/clrwl_gbuffers.fsh",
                     "type": "File",

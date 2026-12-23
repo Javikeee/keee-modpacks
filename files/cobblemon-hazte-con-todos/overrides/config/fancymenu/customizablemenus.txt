@@ -12,3 +12,6 @@ net.minecraft.class_500 {
 net.minecraft.class_5375 {
 }
 
+de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen {
+}
+

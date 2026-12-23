@@ -2,10 +2,10 @@
   "shouldGiveLevels": false,
   "baseXP": 0.8,
   "baseLevels": 1,
-  "enableDailyCap": false,
-  "dailyXpCap": 1000,
-  "dailyLevelCap": 5,
   "xpFromPlayerBattles": true,
   "luckyEggXpBoost": true,
-  "luckyEggXpMultiplier": 1.5
+  "luckyEggXpMultiplier": 1.5,
+  "shouldExpShare": false,
+  "expShareSize": 1,
+  "expShareRadius": 1.0
 }

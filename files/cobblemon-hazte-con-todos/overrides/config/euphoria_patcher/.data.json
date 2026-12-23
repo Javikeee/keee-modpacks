@@ -1,6 +1,6 @@
 {
-  "shaderHash": "af313bd0dcae807bf0e1e0b28a2361f402fb864d1d84565d62154fcf78592dcc",
-  "EPVersion": "1.9.3",
+  "shaderHash": "5e085c28be8585ea19648dd9eaa32614bcbe93f8446b04351eb85e9e26c8ac14",
+  "EPVersion": "1.11.2",
   "styleReimagined": false,
-  "styleUnbound": false
+  "styleUnbound": true
 }

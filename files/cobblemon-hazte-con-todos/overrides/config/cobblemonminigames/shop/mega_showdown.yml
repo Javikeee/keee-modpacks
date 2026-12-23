@@ -1,8 +1,10 @@
 catalog-id: mega_showdown_shop
+enabled: true
 requires-mods:
   - mega_showdown
 categories:
   - id: mega_showdown
+    enabled: true
     name: "Mega Showdown"
     icon: "mega_showdown:mega_bracelet"
     subcategories:

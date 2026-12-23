@@ -1,26 +1,32 @@
 pinball:
   meowth:
     enabled: true
+    showInHome: true
     time: 60
     coinToPlay: 1
   diglett:
     enabled: true
+    showInHome: true
     time: 120
     coinToPlay: 1
   seel:
     enabled: true
+    showInHome: true
     time: 90
     coinToPlay: 1
   gengar:
     enabled: true
+    showInHome: true
     time: 90
     coinToPlay: 1
 snake:
   enabled: true
+  showInHome: true
   coinToPlay: 1
   multiplier: 2.0
 flappybird:
   enabled: true
+  showInHome: true
   coinToPlay: 1
   multiplier: 2.0
   speedBase: 2.0
@@ -28,9 +34,11 @@ flappybird:
   speedMax: 7.0
 slotmachine:
   enabled: true
+  showInHome: true
   coinToPlay: 1
 blockstacker:
   enabled: true
+  showInHome: true
   coinToPlay: 1
   row6Prize: 50
   row7Prize: 250
@@ -40,16 +48,22 @@ blockstacker:
   row8SpeedFrames: 2
 derby:
   enabled: true
+  showInHome: true
 voltorbflip:
   enabled: true
+  showInHome: true
   coinToPlay: 10
 blackjack:
   enabled: true
+  showInHome: true
 roulette:
   enabled: true
+  showInHome: true
   leftTableBet: 1
   rightTableBet: 3
   serviceDayBet: 6
+shop:
+  showInHome: true
 gacha:
   basic:
     enabled: true
@@ -97,6 +111,11 @@ gacha:
       uncommon: 30.0
       rare: 25.0
       ultra-rare: 10.0
+coinCase:
+  collectFromContainers: false
+commands:
+  playerScreens: [
+    ]
 recipes:
   arcadeCoinCrafting: true
   arcadeMachineCrafting: true
@@ -112,6 +131,7 @@ recipes:
   voltorbFlipMachineCrafting: true
   slotMachineCrafting: true
   rouletteMachineCrafting: true
+  shopMachineCrafting: true
   meowthPinballMachineCrafting: true
   diglettPinballMachineCrafting: true
   seelPinballMachineCrafting: true

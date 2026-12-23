@@ -82,6 +82,8 @@ voltorbflip:
   - KEY_BACKSPACE
   quit:
   - KEY_ESCAPE
+  memo:
+  - KEY_X
   up:
   - KEY_UP
   down:
@@ -134,6 +136,10 @@ blackjack:
   - KEY_UP
   down:
   - KEY_DOWN
+  bet_step_prev:
+  - KEY_LEFT
+  bet_step_next:
+  - KEY_RIGHT
 gacha:
   confirm:
   - KEY_SPACE

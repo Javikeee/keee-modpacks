@@ -39,6 +39,20 @@
 		"pinmissile",
 		"thousandarrows"
 	],
+	// Moves that shoot multiple arrows.
+	"multiple_arrow_moves": [
+		"iciclespear",
+		"scaleshot",
+		"spikecannon",
+		"pinmissile",
+		"tachyoncutter",
+		"watershuriken"
+	],
+	// Moves that shoot exactly 2 arrows.
+	"double_arrow_moves": [
+		"dragondarts",
+		"tachyoncutter"
+	],
 	// Moves that shoots multiple bullet
 	"multiple_bullet_moves": [
 		"bulletseed"
@@ -105,6 +119,12 @@
 		"mysticalfire",
 		"oblivionwing",
 		"snipeshot"
+	],
+	// Moves that doesn't require the Pokemon to recharge/charge 1 turn, but you want to extend its recharging time for balancing. Moves that needs to recharge 1 turn have built-in longer recharging time and can't be disabled currently.
+	"extra_recharging_moves": [
+		"hydropump",
+		"fleurcannon",
+		"zapcannon"
 	],
 	// Moves that hurt a target without any projectiles or blast.(The AOE moves will be implemented in another way)
 	"magic_attack_moves": [
@@ -365,6 +385,91 @@
 		"sandsearstorm",
 		"thunder",
 		"earthpower"
+	],
+	// Moves that will be boosted by 50% if used by a Pokemon with Strong Jaw.
+	"biting_moves": [
+		"bite",
+		"hyperfang",
+		"crunch",
+		"poisonfang",
+		"thunderfang",
+		"icefang",
+		"firefang",
+		"psychicfangs",
+		"jawlock",
+		"fishiousrend"
+	],
+	// Moves that can be boosted by Iron Fist(Ability) or Punching Glove(Held Item).
+	"punching_moves": [
+		"cometpunch",
+		"megapunch",
+		"firepunch",
+		"icepunch",
+		"thunderpunch",
+		"dizzypunch",
+		"machpunch",
+		"dynamicpunch",
+		"focuspunch",
+		"meteormash",
+		"shadowpunch",
+		"skyuppercut",
+		"hammerarm",
+		"drainpunch",
+		"bulletpunch",
+		"poweruppunch",
+		"icehammer",
+		"plasmafists",
+		"doubleironbash",
+		"wickedblow",
+		"surgingstrikes",
+		"headlongrush",
+		"jetpunch",
+		"ragefist",
+		"doubleshock"
+	],
+	// This won't influence the way the Pokemon use the move, but move listed here will be boosted by 50% if the move is used by a Pokemon with Mega Launcher.
+	"pulse_moves": [
+		"waterpulse",
+		"aurasphere",
+		"darkpulse",
+		"dragonpulse",
+		"healpulse",
+		"originpulse",
+		"terrainpulse"
+	],
+	// Moves that will be boosted by 50% if the move is used by a Pokemon with Sharpness
+	"slicing_moves": [
+		"cut",
+		"razorleaf",
+		"slash",
+		"furycutter",
+		"metalclaw",
+		"crushclaw",
+		"aircutter",
+		"aerialace",
+		"dragonclaw",
+		"leafblade",
+		"nightslash",
+		"airslash",
+		"xscissor",
+		"shadowclaw",
+		"psychocut",
+		"crosspoison",
+		"sacredsword",
+		"razorshell",
+		"secretsword",
+		"solarblade",
+		"behemothblade",
+		"direclaw",
+		"stoneaxe",
+		"ceaselessedge",
+		"populationbomb",
+		"kowtowcleave",
+		"psyblade",
+		"bitterblade",
+		"aquacutter",
+		"mightycleave",
+		"tachyoncutter"
 	],
 	// Do Pokemon grief(only explosions currently)?
 	"pokemon_griefing": false,

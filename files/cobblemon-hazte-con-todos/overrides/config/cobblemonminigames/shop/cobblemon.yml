@@ -1,8 +1,10 @@
 catalog-id: cobblemon_shop
+enabled: true
 requires-mods:
   - cobblemon
 categories:
   - id: pokeballs
+    enabled: true
     name: "Poke Balls"
     icon: "cobblemon:poke_ball"
     subcategories:
@@ -146,6 +148,7 @@ categories:
             rarity: uncommon
 
   - id: medicine
+    enabled: true
     name: "Medicine"
     icon: "cobblemon:potion"
     subcategories:
@@ -285,6 +288,7 @@ categories:
             rarity: rare
 
   - id: evolution
+    enabled: true
     name: "Evolution"
     icon: "cobblemon:fire_stone"
     subcategories:
@@ -520,6 +524,7 @@ categories:
             rarity: ultra-rare
 
   - id: battle_training
+    enabled: true
     name: "Battle & Training"
     icon: "cobblemon:rare_candy"
     subcategories:
@@ -769,6 +774,7 @@ categories:
             rarity: uncommon
 
   - id: pokemon
+    enabled: true
     name: "Pokemon"
     icon: "cobblemon:poke_ball"
     subcategories:

@@ -1,3 +1,7 @@
+# Toggle on breeding buff (Bottle Cap affects main IVs)
+# Allowed values: true, false - Default: false
+breedingBuff = false
+
 # This is to modify the drop chance of the bottle caps in the Minecraft treasure loot pool
 [minecraft-treasure]
     # Chance of dropping a silver bottle cap

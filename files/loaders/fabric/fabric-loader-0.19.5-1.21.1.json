@@ -8,6 +8,8 @@
   "arguments": {
     "game": [],
     "jvm": [
+      "-XX:+UnlockDiagnosticVMOptions",
+      "-XX:-UseBASE64Intrinsics",
       "-DFabricMcEmu= net.minecraft.client.main.Main "
     ]
   },

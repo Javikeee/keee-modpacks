@@ -343,7 +343,7 @@ layout_action_executable_blocks {
 
 element {
   interactable = true
-  source = %#FF5500%**COBBLE%#%VERSE** [1.7.42](click:open_changelogs) %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
+  source = %#FF5500%**COBBLE%#%VERSE** [1.8.1](click:open_changelogs) %#D3D3D3%[%#%%#00E64D%1.21.1%#%%#D3D3D3%]%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false
